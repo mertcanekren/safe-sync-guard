@@ -1,0 +1,11 @@
+{
+    "name": "mertcanekren/safe-sync-guard",
+    "description": "Stops a sync from mass-deleting local records when a remote API returns an empty or partial list.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["sync", "api", "safety", "stock", "ecommerce", "cron"],
+    "authors": [{"name": "Mertcan Ekren"}],
+    "require": {"php": ">=7.4"},
+    "autoload": {"psr-4": {"SafeSyncGuard\\": "src/"}},
+    "scripts": {"test": "php tests/run.php"}
+}
